@@ -1,9 +1,13 @@
 import { resolve } from "node:path";
 import { archived, issue, preview, trace, verify, type Inputs } from "./dispatch/archive.js";
-import { conditionLog, saveCondition } from "./custody/condition-log.js";
+import { conditionLog, saveCondition, verifyCondition } from "./custody/condition-log.js";
 import { issueUnloading, unloading, verifyUnloading } from "./custody/unloading.js";
 import { documentLedger, reconcileLedger } from "./dispatch/ledger.js";
 import { compareHandoffs } from "./dispatch/revisions.js";
+import {
+  handoverConclusion, issueCredential, issueDossier, verifyCredential, verifyDossier,
+  type PurposeFiles,
+} from "./dispatch/handover.js";
 import { id, natural } from "./catalog/schema.js";
 
 function options(values: string[]) {
@@ -100,6 +104,75 @@ async function main(argv: string[]) {
     ensureEmpty(args);
     return reconcileLedger(report, ledger);
   }
+  if (action === "verify-condition") {
+    const report = resolve(take(args, "--report"));
+    const diary = resolve(take(args, "--diary"));
+    const destination = resolve(take(args, "--out"));
+    ensureEmpty(args);
+    return verifyCondition(report, diary, destination);
+  }
+  if (["handover", "purpose-handover", "purpose"].includes(action)) {
+    const files: PurposeFiles = {
+      report: resolve(take(args, "--report")),
+      catalog: resolve(take(args, "--catalog")),
+      authorizations: resolve(take(args, "--authorizations")),
+      condition: take(args, "--condition", "") || undefined,
+    };
+    const at = number(take(args, "--at"), "handover minute");
+    ensureEmpty(args);
+    return handoverConclusion(files, at);
+  }
+  if (["issue-credential", "issue-public-credential"].includes(action)) {
+    const files: PurposeFiles = {
+      report: resolve(take(args, "--report")),
+      catalog: resolve(take(args, "--catalog")),
+      authorizations: resolve(take(args, "--authorizations")),
+      condition: take(args, "--condition", "") || undefined,
+    };
+    const purpose = take(args, "--purpose");
+    if (purpose !== "study" && purpose !== "display") {
+      throw new Error("invalid --purpose (study or display)");
+    }
+    const at = number(take(args, "--at"), "handover minute");
+    const destination = resolve(take(args, "--out"));
+    ensureEmpty(args);
+    return issueCredential(files, at, purpose, destination);
+  }
+  if (["verify-credential", "verify-public-credential"].includes(action)) {
+    const files: PurposeFiles = {
+      report: resolve(take(args, "--report")),
+      catalog: resolve(take(args, "--catalog")),
+      authorizations: resolve(take(args, "--authorizations")),
+      condition: take(args, "--condition", "") || undefined,
+    };
+    const destination = resolve(take(args, "--out"));
+    ensureEmpty(args);
+    return verifyCredential(files, destination);
+  }
+  if (["issue-dossier", "issue-internal-dossier"].includes(action)) {
+    const files: PurposeFiles = {
+      report: resolve(take(args, "--report")),
+      catalog: resolve(take(args, "--catalog")),
+      authorizations: resolve(take(args, "--authorizations")),
+      condition: take(args, "--condition", "") || undefined,
+    };
+    const at = number(take(args, "--at"), "dossier minute");
+    const destination = resolve(take(args, "--out"));
+    ensureEmpty(args);
+    return issueDossier(files, at, destination);
+  }
+  if (["verify-dossier", "verify-internal-dossier"].includes(action)) {
+    const files: PurposeFiles = {
+      report: resolve(take(args, "--report")),
+      catalog: resolve(take(args, "--catalog")),
+      authorizations: resolve(take(args, "--authorizations")),
+      condition: take(args, "--condition", "") || undefined,
+    };
+    const destination = resolve(take(args, "--out"));
+    const diary = take(args, "--diary", "") || undefined;
+    ensureEmpty(args);
+    return verifyDossier(files, destination, diary);
+  }
   if (action === "trace") {
     const path = resolve(take(args, "--report"));
     const sources = resolve(take(args, "--inventory"));
@@ -114,7 +187,10 @@ async function main(argv: string[]) {
     return archived(file);
   }
   if (action !== "preview" && action !== "issue" && action !== "verify") {
-    throw new Error("choose preview, issue, verify, read or trace");
+    throw new Error("choose preview, issue, verify, read, trace, compare, condition, " +
+      "issue-condition, verify-condition, unloading, issue-unloading, verify-unloading, " +
+      "ledger, issue-ledger, handover, issue-credential, verify-credential, " +
+      "issue-dossier or verify-dossier");
   }
   const source = inputs(args);
   if (action === "verify") {

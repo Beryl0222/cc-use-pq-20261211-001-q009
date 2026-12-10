@@ -168,3 +168,22 @@ export async function saveCondition(report: string, diary: string, cutoff: numbe
   await writeOnce(file, envelope);
   return envelope;
 }
+
+/** 复核已签出的件况审计：信封校验、格式与同一份日记重算必须一致。 */
+export async function verifyCondition(report: string, diary: string, file: string) {
+  const saved = fields(await readJson(file), ["checksum", "audit"], "condition archive");
+  const fingerprint = sha(saved.checksum, "condition checksum");
+  if (hash(canonical(saved.audit)) !== fingerprint) {
+    throw new Error("condition audit checksum does not match");
+  }
+  const audit = fields(saved.audit,
+    ["format", "cutoff", "handoff", "input", "books", "rejected"], "condition audit");
+  if (audit.format !== "loan-condition-audit/1") {
+    throw new Error("unknown condition audit");
+  }
+  const reproduced = await conditionLog(report, diary, natural(audit.cutoff, "archived minute"));
+  if (hash(canonical(reproduced)) !== fingerprint) {
+    throw new Error("condition audit cannot be replayed with the supplied diary");
+  }
+  return { verified: true as const, checksum: fingerprint };
+}
