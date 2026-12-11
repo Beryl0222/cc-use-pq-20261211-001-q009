@@ -1,0 +1,2 @@
+component is not on the public pickup sheet: StudySample
+StudySample exit=1

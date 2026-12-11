@@ -1,0 +1,4 @@
+64:{"type":"open","book":"SwapBook","lender":"North","received":16}
+195:{"type":"piece","number":1,"object":"PairAlpha","crate":"CasePair","seal":"SealPair","mass":300,"condition":"clear","note":"内部来源调换演练：授权与件况来源应被交叉发现。"}
+194:{"type":"piece","number":2,"object":"PairBeta","crate":"CasePair","seal":"SealPair","mass":310,"condition":"clear","note":"内部来源调换演练：授权与件况来源应被交叉发现。"}
+104:{"type":"close","count":2,"contents":"4fb4a4ea9288b5e7cb35e0601f3ccb1f063047a7b19b70b68bd7aadae2201008"}

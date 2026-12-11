@@ -4,6 +4,10 @@ import { conditionLog, saveCondition } from "./custody/condition-log.js";
 import { issueUnloading, unloading, verifyUnloading } from "./custody/unloading.js";
 import { documentLedger, reconcileLedger } from "./dispatch/ledger.js";
 import { compareHandoffs } from "./dispatch/revisions.js";
+import {
+  issuePurposeHandover, lookupPublicComponent, purposePreview,
+  readPublicVoucher, verifyPurposeHandover,
+} from "./dispatch/purpose.js";
 import { id, natural } from "./catalog/schema.js";
 
 function options(values: string[]) {
@@ -100,6 +104,37 @@ async function main(argv: string[]) {
     ensureEmpty(args);
     return reconcileLedger(report, ledger);
   }
+  if (action === "read-public" || action === "public-lookup") {
+    const publicFile = resolve(take(args, "--public"));
+    if (action === "public-lookup") {
+      const key = id(take(args, "--object"), "object");
+      ensureEmpty(args);
+      const { checksum, voucher } = await readPublicVoucher(publicFile);
+      return { found: true, sheet: checksum, component: lookupPublicComponent(voucher, key) };
+    }
+    ensureEmpty(args);
+    return readPublicVoucher(publicFile);
+  }
+  if (action === "purpose" || action === "issue-purpose" || action === "verify-purpose") {
+    const report = resolve(take(args, "--report"));
+    const purposes = resolve(take(args, "--purposes"));
+    const catalogFile = resolve(take(args, "--catalog"));
+    if (action === "verify-purpose") {
+      const publicFile = resolve(take(args, "--public"));
+      const internalFile = resolve(take(args, "--internal"));
+      ensureEmpty(args);
+      return verifyPurposeHandover(report, purposes, catalogFile, publicFile, internalFile);
+    }
+    const minute = number(take(args, "--at"), "purpose minute");
+    if (action === "issue-purpose") {
+      const publicFile = resolve(take(args, "--public"));
+      const internalFile = resolve(take(args, "--internal"));
+      ensureEmpty(args);
+      return issuePurposeHandover(report, purposes, minute, catalogFile, publicFile, internalFile);
+    }
+    ensureEmpty(args);
+    return purposePreview(report, purposes, minute, catalogFile);
+  }
   if (action === "trace") {
     const path = resolve(take(args, "--report"));
     const sources = resolve(take(args, "--inventory"));
@@ -114,7 +149,7 @@ async function main(argv: string[]) {
     return archived(file);
   }
   if (action !== "preview" && action !== "issue" && action !== "verify") {
-    throw new Error("choose preview, issue, verify, read or trace");
+    throw new Error("choose preview, issue, verify, read, trace, purpose, issue-purpose, verify-purpose, read-public, public-lookup or the other custody commands");
   }
   const source = inputs(args);
   if (action === "verify") {

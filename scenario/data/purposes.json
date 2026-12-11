@@ -1,0 +1,452 @@
+{
+  "format": "loan-purpose-package/1",
+  "handoff": "305412b7b209bc90de19f58994ddd2ae2aaaa7940dfa865806e79a38c0d0b2ef",
+  "sources": [
+    {
+      "kind": "authorization",
+      "id": "AUTH-STUDY-01",
+      "book": "StudyBook",
+      "object": "StudySample",
+      "purpose": "study",
+      "basis": "primary",
+      "lender": "NorthVault",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-STUDY-01",
+        "minute": 8,
+        "state": "approved"
+      },
+      "receiverReview": null,
+      "note": "正式借出前仅批准库内学习；只能进入库内领取通道。"
+    },
+    {
+      "kind": "condition",
+      "id": "COND-STUDY-01",
+      "book": "StudyBook",
+      "object": "StudySample",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-STUDY-01-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "NorthVault",
+          "condition": "clear",
+          "observed": 8,
+          "received": 10,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-STUDY-01-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 18,
+          "received": 20,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    },
+    {
+      "kind": "authorization",
+      "id": "AUTH-SUPP-02",
+      "book": "SupplementBook",
+      "object": "SupplementVase",
+      "purpose": "exhibit",
+      "basis": "supplementary",
+      "lender": "North",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-SUPP-02",
+        "minute": 11,
+        "state": "approved"
+      },
+      "receiverReview": {
+        "id": "RR-SUPP-02",
+        "minute": 26,
+        "state": "pending"
+      },
+      "note": "补充授权已由出借方批准展示；接收馆复核尚未确认，结论应为待核。"
+    },
+    {
+      "kind": "condition",
+      "id": "COND-SUPP-02",
+      "book": "SupplementBook",
+      "object": "SupplementVase",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-SUPP-02-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "North",
+          "condition": "clear",
+          "observed": 10,
+          "received": 12,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-SUPP-02-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 20,
+          "received": 22,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    },
+    {
+      "kind": "authorization",
+      "id": "AUTH-SERIES-01",
+      "book": "SeriesBook",
+      "object": "Similar01",
+      "purpose": "exhibit",
+      "basis": "primary",
+      "lender": "North",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-SERIES-01",
+        "minute": 13,
+        "state": "approved"
+      },
+      "receiverReview": {
+        "id": "RR-SERIES-01",
+        "minute": 24,
+        "state": "confirmed"
+      },
+      "note": "同类件 01 的完整批准链，按实物独立办理。"
+    },
+    {
+      "kind": "condition",
+      "id": "COND-SERIES-01",
+      "book": "SeriesBook",
+      "object": "Similar01",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-SERIES-01-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "North",
+          "condition": "clear",
+          "observed": 12,
+          "received": 14,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-SERIES-01-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 22,
+          "received": 24,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    },
+    {
+      "kind": "authorization",
+      "id": "AUTH-SERIES-02",
+      "book": "SeriesBook",
+      "object": "Similar02",
+      "purpose": "exhibit",
+      "basis": "primary",
+      "lender": "North",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-SERIES-02",
+        "minute": 13,
+        "state": "approved"
+      },
+      "receiverReview": {
+        "id": "RR-SERIES-02",
+        "minute": 24,
+        "state": "confirmed"
+      },
+      "note": "同类件 02 的完整批准链，按实物独立办理。"
+    },
+    {
+      "kind": "condition",
+      "id": "COND-SERIES-02",
+      "book": "SeriesBook",
+      "object": "Similar02",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-SERIES-02-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "North",
+          "condition": "clear",
+          "observed": 12,
+          "received": 14,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-SERIES-02-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 22,
+          "received": 24,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    },
+    {
+      "kind": "authorization",
+      "id": "AUTH-SERIES-03",
+      "book": "SeriesBook",
+      "object": "Similar03",
+      "purpose": "exhibit",
+      "basis": "primary",
+      "lender": "North",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-SERIES-03",
+        "minute": 13,
+        "state": "approved"
+      },
+      "receiverReview": {
+        "id": "RR-SERIES-03",
+        "minute": 24,
+        "state": "confirmed"
+      },
+      "note": "同类件 03 的完整批准链，按实物独立办理。"
+    },
+    {
+      "kind": "condition",
+      "id": "COND-SERIES-03",
+      "book": "SeriesBook",
+      "object": "Similar03",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-SERIES-03-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "North",
+          "condition": "clear",
+          "observed": 12,
+          "received": 14,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-SERIES-03-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 22,
+          "received": 24,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    },
+    {
+      "kind": "authorization",
+      "id": "AUTH-SERIES-04",
+      "book": "SeriesBook",
+      "object": "Similar04",
+      "purpose": "exhibit",
+      "basis": "primary",
+      "lender": "North",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-SERIES-04",
+        "minute": 13,
+        "state": "approved"
+      },
+      "receiverReview": {
+        "id": "RR-SERIES-04",
+        "minute": 24,
+        "state": "confirmed"
+      },
+      "note": "同类件 04 的完整批准链，按实物独立办理。"
+    },
+    {
+      "kind": "condition",
+      "id": "COND-SERIES-04",
+      "book": "SeriesBook",
+      "object": "Similar04",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-SERIES-04-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "North",
+          "condition": "clear",
+          "observed": 12,
+          "received": 14,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-SERIES-04-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 22,
+          "received": 24,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    },
+    {
+      "kind": "authorization",
+      "id": "AUTH-PAIR-A",
+      "book": "SwapBook",
+      "object": "PairAlpha",
+      "purpose": "exhibit",
+      "basis": "primary",
+      "lender": "North",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-PAIR-A",
+        "minute": 15,
+        "state": "approved"
+      },
+      "receiverReview": {
+        "id": "RR-PAIR-A",
+        "minute": 25,
+        "state": "confirmed"
+      },
+      "note": ""
+    },
+    {
+      "kind": "authorization",
+      "id": "AUTH-PAIR-B",
+      "book": "SwapBook",
+      "object": "PairBeta",
+      "purpose": "exhibit",
+      "basis": "primary",
+      "lender": "North",
+      "receiver": "Atrium",
+      "lenderApproval": {
+        "id": "LA-PAIR-B",
+        "minute": 15,
+        "state": "approved"
+      },
+      "receiverReview": {
+        "id": "RR-PAIR-B",
+        "minute": 25,
+        "state": "confirmed"
+      },
+      "note": ""
+    },
+    {
+      "kind": "condition",
+      "id": "COND-PAIR-A",
+      "book": "SwapBook",
+      "object": "PairAlpha",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-PAIR-A-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "North",
+          "condition": "clear",
+          "observed": 14,
+          "received": 16,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-PAIR-A-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 24,
+          "received": 26,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    },
+    {
+      "kind": "condition",
+      "id": "COND-PAIR-B",
+      "book": "SwapBook",
+      "object": "PairBeta",
+      "note": "",
+      "checks": [
+        {
+          "id": "COND-PAIR-B-I",
+          "stage": "before_loading",
+          "curator": "Lin",
+          "museum": "North",
+          "condition": "clear",
+          "observed": 14,
+          "received": 16,
+          "reason": "装载前目检完好，封条完整。"
+        },
+        {
+          "id": "COND-PAIR-B-F",
+          "stage": "at_receiving",
+          "curator": "Chen",
+          "museum": "Atrium",
+          "condition": "clear",
+          "observed": 24,
+          "received": 26,
+          "reason": "接收馆入库复核件况清楚。"
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "book": "StudyBook",
+      "object": "StudySample",
+      "authorization": "AUTH-STUDY-01",
+      "condition": "COND-STUDY-01"
+    },
+    {
+      "book": "SupplementBook",
+      "object": "SupplementVase",
+      "authorization": "AUTH-SUPP-02",
+      "condition": "COND-SUPP-02"
+    },
+    {
+      "book": "SeriesBook",
+      "object": "Similar01",
+      "authorization": "AUTH-SERIES-01",
+      "condition": "COND-SERIES-01"
+    },
+    {
+      "book": "SeriesBook",
+      "object": "Similar02",
+      "authorization": "AUTH-SERIES-02",
+      "condition": "COND-SERIES-02"
+    },
+    {
+      "book": "SeriesBook",
+      "object": "Similar03",
+      "authorization": "AUTH-SERIES-03",
+      "condition": "COND-SERIES-03"
+    },
+    {
+      "book": "SeriesBook",
+      "object": "Similar04",
+      "authorization": "AUTH-SERIES-04",
+      "condition": "COND-SERIES-04"
+    },
+    {
+      "book": "SwapBook",
+      "object": "PairAlpha",
+      "authorization": "AUTH-PAIR-B",
+      "condition": "COND-PAIR-B"
+    },
+    {
+      "book": "SwapBook",
+      "object": "PairBeta",
+      "authorization": "AUTH-PAIR-A",
+      "condition": "COND-PAIR-A"
+    }
+  ]
+}

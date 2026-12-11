@@ -1,0 +1,321 @@
+{
+  "report": {
+    "format": "loan-handoff/1",
+    "edition": "PurposeDay-009",
+    "cutoff": 25,
+    "inputs": {
+      "catalog": "8cb4d7fecaf9dca45809973e071de7b8104680e4e99d0f3b29a75d6d149ff371",
+      "receipts": "cfdd07479184cfa692d3a4624695f6d38e4df639dae2c81cde52f40733dd1405",
+      "plan": "a156853e8419cfcaef5c52369df36a12c801c633da6c1177afd1a5cbed607985"
+    },
+    "streams": [
+      {
+        "source": "SeriesBookShelf",
+        "size": 1027,
+        "digest": "27a9ac29a3784d0c7de45c407ebd26646ffb43fb13321e7ed2fd08a4bed1bf08"
+      },
+      {
+        "source": "StudyBookShelf",
+        "size": 393,
+        "digest": "553dea800218703e40c94a09849768ae972d2232ee4973ad7dd85da3c04180d7"
+      },
+      {
+        "source": "SupplementBookShelf",
+        "size": 397,
+        "digest": "fbb15fe7289ad609b4b20056cf9e6f78384705bc0894cf9ae1a297720a97effb"
+      },
+      {
+        "source": "SwapBookShelf",
+        "size": 576,
+        "digest": "a8ea82b54fdd828e18e6a5273bfa38661805de1af0f7dd1ce491f726a6957056"
+      }
+    ],
+    "checked": [
+      {
+        "book": "SeriesBook",
+        "lender": "North",
+        "receiver": "Atrium",
+        "items": [
+          {
+            "object": "Similar01",
+            "crate": "CaseSeries",
+            "state": "accepted",
+            "span": {
+              "source": "SeriesBookShelf",
+              "start": 70,
+              "end": 282
+            },
+            "observedMass": 480
+          },
+          {
+            "object": "Similar02",
+            "crate": "CaseSeries",
+            "state": "accepted",
+            "span": {
+              "source": "SeriesBookShelf",
+              "start": 282,
+              "end": 494
+            },
+            "observedMass": 480
+          },
+          {
+            "object": "Similar03",
+            "crate": "CaseSeries",
+            "state": "accepted",
+            "span": {
+              "source": "SeriesBookShelf",
+              "start": 494,
+              "end": 706
+            },
+            "observedMass": 480
+          },
+          {
+            "object": "Similar04",
+            "crate": "CaseSeries",
+            "state": "accepted",
+            "span": {
+              "source": "SeriesBookShelf",
+              "start": 706,
+              "end": 918
+            },
+            "observedMass": 480
+          }
+        ],
+        "crates": [
+          {
+            "crate": "CaseSeries",
+            "total": 1920,
+            "inspection": {
+              "state": "confirmed",
+              "witness": [
+                "Rec-SeriesBook"
+              ]
+            }
+          }
+        ],
+        "unlisted": [],
+        "received": 14,
+        "proof": "f0b4c88b8368001a300d0548f17f8e6b011d04eff96e06cdd688c4b90458701d",
+        "source": {
+          "source": "SeriesBookShelf",
+          "start": 0,
+          "end": 1027
+        },
+        "state": "ready"
+      },
+      {
+        "book": "StudyBook",
+        "lender": "NorthVault",
+        "receiver": "Atrium",
+        "items": [
+          {
+            "object": "StudySample",
+            "crate": "CaseStudy",
+            "state": "accepted",
+            "span": {
+              "source": "StudyBookShelf",
+              "start": 74,
+              "end": 284
+            },
+            "observedMass": 500
+          }
+        ],
+        "crates": [
+          {
+            "crate": "CaseStudy",
+            "total": 500,
+            "inspection": {
+              "state": "confirmed",
+              "witness": [
+                "Rec-StudyBook"
+              ]
+            }
+          }
+        ],
+        "unlisted": [],
+        "received": 10,
+        "proof": "48080fa84bfbb18b2aff2246d50bd90f11d40c7281d2cdaac82ad796cbaf6f5d",
+        "source": {
+          "source": "StudyBookShelf",
+          "start": 0,
+          "end": 393
+        },
+        "state": "ready"
+      },
+      {
+        "book": "SupplementBook",
+        "lender": "North",
+        "receiver": "Atrium",
+        "items": [
+          {
+            "object": "SupplementVase",
+            "crate": "CaseSupp",
+            "state": "accepted",
+            "span": {
+              "source": "SupplementBookShelf",
+              "start": 74,
+              "end": 288
+            },
+            "observedMass": 620
+          }
+        ],
+        "crates": [
+          {
+            "crate": "CaseSupp",
+            "total": 620,
+            "inspection": {
+              "state": "confirmed",
+              "witness": [
+                "Rec-SupplementBook"
+              ]
+            }
+          }
+        ],
+        "unlisted": [],
+        "received": 12,
+        "proof": "8dd7568d0f66a14e28b3d922baee42f2c5dd0a612b9d7922e04981fa5c9de742",
+        "source": {
+          "source": "SupplementBookShelf",
+          "start": 0,
+          "end": 397
+        },
+        "state": "ready"
+      },
+      {
+        "book": "SwapBook",
+        "lender": "North",
+        "receiver": "Atrium",
+        "items": [
+          {
+            "object": "PairAlpha",
+            "crate": "CasePair",
+            "state": "accepted",
+            "span": {
+              "source": "SwapBookShelf",
+              "start": 68,
+              "end": 268
+            },
+            "observedMass": 300
+          },
+          {
+            "object": "PairBeta",
+            "crate": "CasePair",
+            "state": "accepted",
+            "span": {
+              "source": "SwapBookShelf",
+              "start": 268,
+              "end": 467
+            },
+            "observedMass": 310
+          }
+        ],
+        "crates": [
+          {
+            "crate": "CasePair",
+            "total": 610,
+            "inspection": {
+              "state": "confirmed",
+              "witness": [
+                "Rec-SwapBook"
+              ]
+            }
+          }
+        ],
+        "unlisted": [],
+        "received": 16,
+        "proof": "4fb4a4ea9288b5e7cb35e0601f3ccb1f063047a7b19b70b68bd7aadae2201008",
+        "source": {
+          "source": "SwapBookShelf",
+          "start": 0,
+          "end": 576
+        },
+        "state": "ready"
+      }
+    ],
+    "other": [],
+    "faults": [],
+    "schedule": [
+      {
+        "request": "Req-SeriesBook",
+        "book": "SeriesBook",
+        "attempts": [
+          {
+            "placement": {
+              "bay": "Main",
+              "from": 58,
+              "to": 70
+            },
+            "status": "scheduled"
+          }
+        ],
+        "state": "scheduled",
+        "chosen": {
+          "bay": "Main",
+          "from": 58,
+          "to": 70
+        }
+      },
+      {
+        "request": "Req-StudyBook",
+        "book": "StudyBook",
+        "attempts": [
+          {
+            "placement": {
+              "bay": "Main",
+              "from": 30,
+              "to": 42
+            },
+            "status": "scheduled"
+          }
+        ],
+        "state": "scheduled",
+        "chosen": {
+          "bay": "Main",
+          "from": 30,
+          "to": 42
+        }
+      },
+      {
+        "request": "Req-SupplementBook",
+        "book": "SupplementBook",
+        "attempts": [
+          {
+            "placement": {
+              "bay": "Main",
+              "from": 44,
+              "to": 56
+            },
+            "status": "scheduled"
+          }
+        ],
+        "state": "scheduled",
+        "chosen": {
+          "bay": "Main",
+          "from": 44,
+          "to": 56
+        }
+      },
+      {
+        "request": "Req-SwapBook",
+        "book": "SwapBook",
+        "attempts": [
+          {
+            "placement": {
+              "bay": "Main",
+              "from": 72,
+              "to": 84
+            },
+            "status": "scheduled"
+          }
+        ],
+        "state": "scheduled",
+        "chosen": {
+          "bay": "Main",
+          "from": 72,
+          "to": 84
+        }
+      }
+    ]
+  },
+  "checksum": "305412b7b209bc90de19f58994ddd2ae2aaaa7940dfa865806e79a38c0d0b2ef"
+}

@@ -1,0 +1,13 @@
+{
+  "found": true,
+  "sheet": "7dd3b44f3f211ae70eabdf7806b2a4f21b3150b19720560283ef6967189bf538",
+  "component": {
+    "credential": "PUB-a0ee7175b0180882",
+    "book": "SeriesBook",
+    "object": "Similar02",
+    "crate": "CaseSeries",
+    "seal": "SealSeries",
+    "display": "Similar-Exhibition",
+    "approval": "AUTH-SERIES-02"
+  }
+}

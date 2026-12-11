@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "edition": "PurposeDay-009",
+  "loans": [
+    {
+      "book": "StudyBook",
+      "lender": "NorthVault",
+      "receiver": "Atrium",
+      "from": 5,
+      "to": 200,
+      "deposit": 8,
+      "pieces": [
+        {
+          "object": "StudySample",
+          "crate": "CaseStudy",
+          "mass": 500,
+          "tolerance": 15,
+          "display": "In-Vault-Study"
+        }
+      ]
+    },
+    {
+      "book": "SupplementBook",
+      "lender": "North",
+      "receiver": "Atrium",
+      "from": 5,
+      "to": 200,
+      "deposit": 8,
+      "pieces": [
+        {
+          "object": "SupplementVase",
+          "crate": "CaseSupp",
+          "mass": 620,
+          "tolerance": 15,
+          "display": "Supplementary-Display"
+        }
+      ]
+    },
+    {
+      "book": "SeriesBook",
+      "lender": "North",
+      "receiver": "Atrium",
+      "from": 5,
+      "to": 200,
+      "deposit": 8,
+      "pieces": [
+        {
+          "object": "Similar01",
+          "crate": "CaseSeries",
+          "mass": 480,
+          "tolerance": 15,
+          "display": "Similar-Exhibition"
+        },
+        {
+          "object": "Similar02",
+          "crate": "CaseSeries",
+          "mass": 480,
+          "tolerance": 15,
+          "display": "Similar-Exhibition"
+        },
+        {
+          "object": "Similar03",
+          "crate": "CaseSeries",
+          "mass": 480,
+          "tolerance": 15,
+          "display": "Similar-Exhibition"
+        },
+        {
+          "object": "Similar04",
+          "crate": "CaseSeries",
+          "mass": 480,
+          "tolerance": 15,
+          "display": "Similar-Exhibition"
+        }
+      ]
+    },
+    {
+      "book": "SwapBook",
+      "lender": "North",
+      "receiver": "Atrium",
+      "from": 5,
+      "to": 200,
+      "deposit": 8,
+      "pieces": [
+        {
+          "object": "PairAlpha",
+          "crate": "CasePair",
+          "mass": 300,
+          "tolerance": 15,
+          "display": "Swap-Pair"
+        },
+        {
+          "object": "PairBeta",
+          "crate": "CasePair",
+          "mass": 310,
+          "tolerance": 15,
+          "display": "Swap-Pair"
+        }
+      ]
+    }
+  ],
+  "crates": [
+    {
+      "crate": "CaseStudy",
+      "seal": "SealStudy",
+      "owner": "NorthVault",
+      "capacity": 2000
+    },
+    {
+      "crate": "CaseSupp",
+      "seal": "SealSupp",
+      "owner": "North",
+      "capacity": 2000
+    },
+    {
+      "crate": "CaseSeries",
+      "seal": "SealSeries",
+      "owner": "North",
+      "capacity": 2000
+    },
+    {
+      "crate": "CasePair",
+      "seal": "SealPair",
+      "owner": "North",
+      "capacity": 2000
+    }
+  ],
+  "facilities": [
+    {
+      "owner": "Atrium",
+      "bay": "Main",
+      "maximumMass": 5000,
+      "windows": [
+        {
+          "from": 0,
+          "to": 500
+        }
+      ]
+    },
+    {
+      "owner": "Atrium",
+      "bay": "Small",
+      "maximumMass": 1000,
+      "windows": [
+        {
+          "from": 0,
+          "to": 500
+        }
+      ]
+    }
+  ]
+}

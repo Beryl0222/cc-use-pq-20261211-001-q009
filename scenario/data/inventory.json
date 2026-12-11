@@ -1,0 +1,20 @@
+{
+  "streams": [
+    {
+      "source": "StudyBookShelf",
+      "file": "study.book"
+    },
+    {
+      "source": "SupplementBookShelf",
+      "file": "supplement.book"
+    },
+    {
+      "source": "SeriesBookShelf",
+      "file": "series.book"
+    },
+    {
+      "source": "SwapBookShelf",
+      "file": "swap.book"
+    }
+  ]
+}

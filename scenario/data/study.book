@@ -1,0 +1,3 @@
+70:{"type":"open","book":"StudyBook","lender":"NorthVault","received":10}
+205:{"type":"piece","number":1,"object":"StudySample","crate":"CaseStudy","seal":"SealStudy","mass":500,"condition":"clear","note":"一件样本：正式借出前只批准库内学习，不得公开展出。"}
+104:{"type":"close","count":1,"contents":"48080fa84bfbb18b2aff2246d50bd90f11d40c7281d2cdaac82ad796cbaf6f5d"}

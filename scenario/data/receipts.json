@@ -1,0 +1,44 @@
+{
+  "receipts": [
+    {
+      "receipt": "Rec-StudyBook",
+      "book": "StudyBook",
+      "crate": "CaseStudy",
+      "museum": "Atrium",
+      "seal": "SealStudy",
+      "proof": "48080fa84bfbb18b2aff2246d50bd90f11d40c7281d2cdaac82ad796cbaf6f5d",
+      "minute": 20,
+      "state": "confirmed"
+    },
+    {
+      "receipt": "Rec-SupplementBook",
+      "book": "SupplementBook",
+      "crate": "CaseSupp",
+      "museum": "Atrium",
+      "seal": "SealSupp",
+      "proof": "8dd7568d0f66a14e28b3d922baee42f2c5dd0a612b9d7922e04981fa5c9de742",
+      "minute": 20,
+      "state": "confirmed"
+    },
+    {
+      "receipt": "Rec-SeriesBook",
+      "book": "SeriesBook",
+      "crate": "CaseSeries",
+      "museum": "Atrium",
+      "seal": "SealSeries",
+      "proof": "f0b4c88b8368001a300d0548f17f8e6b011d04eff96e06cdd688c4b90458701d",
+      "minute": 20,
+      "state": "confirmed"
+    },
+    {
+      "receipt": "Rec-SwapBook",
+      "book": "SwapBook",
+      "crate": "CasePair",
+      "museum": "Atrium",
+      "seal": "SealPair",
+      "proof": "4fb4a4ea9288b5e7cb35e0601f3ccb1f063047a7b19b70b68bd7aadae2201008",
+      "minute": 20,
+      "state": "confirmed"
+    }
+  ]
+}

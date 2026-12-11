@@ -1,0 +1,6 @@
+66:{"type":"open","book":"SeriesBook","lender":"North","received":14}
+207:{"type":"piece","number":1,"object":"Similar01","crate":"CaseSeries","seal":"SealSeries","mass":480,"condition":"clear","note":"临时借展同类件第 1/4 件，授权与接收复核均已完整批准。"}
+207:{"type":"piece","number":2,"object":"Similar02","crate":"CaseSeries","seal":"SealSeries","mass":480,"condition":"clear","note":"临时借展同类件第 2/4 件，授权与接收复核均已完整批准。"}
+207:{"type":"piece","number":3,"object":"Similar03","crate":"CaseSeries","seal":"SealSeries","mass":480,"condition":"clear","note":"临时借展同类件第 3/4 件，授权与接收复核均已完整批准。"}
+207:{"type":"piece","number":4,"object":"Similar04","crate":"CaseSeries","seal":"SealSeries","mass":480,"condition":"clear","note":"临时借展同类件第 4/4 件，授权与接收复核均已完整批准。"}
+104:{"type":"close","count":4,"contents":"f0b4c88b8368001a300d0548f17f8e6b011d04eff96e06cdd688c4b90458701d"}

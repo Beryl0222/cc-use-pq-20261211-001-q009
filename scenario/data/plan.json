@@ -1,0 +1,53 @@
+{
+  "requests": [
+    {
+      "id": "Req-StudyBook",
+      "book": "StudyBook",
+      "handling": "ordinary",
+      "options": [
+        {
+          "bay": "Main",
+          "from": 30,
+          "to": 42
+        }
+      ]
+    },
+    {
+      "id": "Req-SupplementBook",
+      "book": "SupplementBook",
+      "handling": "ordinary",
+      "options": [
+        {
+          "bay": "Main",
+          "from": 44,
+          "to": 56
+        }
+      ]
+    },
+    {
+      "id": "Req-SeriesBook",
+      "book": "SeriesBook",
+      "handling": "ordinary",
+      "options": [
+        {
+          "bay": "Main",
+          "from": 58,
+          "to": 70
+        }
+      ]
+    },
+    {
+      "id": "Req-SwapBook",
+      "book": "SwapBook",
+      "handling": "ordinary",
+      "options": [
+        {
+          "bay": "Main",
+          "from": 72,
+          "to": 84
+        }
+      ]
+    }
+  ],
+  "unavailable": []
+}

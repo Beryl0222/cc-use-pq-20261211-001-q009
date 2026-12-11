@@ -1,0 +1,47 @@
+{
+  "checksum": "7dd3b44f3f211ae70eabdf7806b2a4f21b3150b19720560283ef6967189bf538",
+  "voucher": {
+    "format": "loan-public-pickup/1",
+    "edition": "PurposeDay-009",
+    "at": 30,
+    "batch": "BATCH-f551835a4d1f6184",
+    "components": [
+      {
+        "credential": "PUB-6183b634ea90572e",
+        "book": "SeriesBook",
+        "object": "Similar01",
+        "crate": "CaseSeries",
+        "seal": "SealSeries",
+        "display": "Similar-Exhibition",
+        "approval": "AUTH-SERIES-01"
+      },
+      {
+        "credential": "PUB-a0ee7175b0180882",
+        "book": "SeriesBook",
+        "object": "Similar02",
+        "crate": "CaseSeries",
+        "seal": "SealSeries",
+        "display": "Similar-Exhibition",
+        "approval": "AUTH-SERIES-02"
+      },
+      {
+        "credential": "PUB-ce40860848c57987",
+        "book": "SeriesBook",
+        "object": "Similar03",
+        "crate": "CaseSeries",
+        "seal": "SealSeries",
+        "display": "Similar-Exhibition",
+        "approval": "AUTH-SERIES-03"
+      },
+      {
+        "credential": "PUB-7adbdf134fac8462",
+        "book": "SeriesBook",
+        "object": "Similar04",
+        "crate": "CaseSeries",
+        "seal": "SealSeries",
+        "display": "Similar-Exhibition",
+        "approval": "AUTH-SERIES-04"
+      }
+    ]
+  }
+}
